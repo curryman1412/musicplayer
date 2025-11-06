@@ -1,11 +1,20 @@
+ import { SignedIn, SignInButton, SignedOut, UserButton} from "@clerk/clerk-react";
+ import { Button } from "./components/ui/button";
+
 function App() {
   return (
-    <div>
-      <h1 className="text-red-400 text-3xl">
-        Hello
-      </h1>
-      <button>this is a button</button>
-    </div>
+    <header>
+      <SignedOut>
+        <SignInButton>
+          <Button>
+            Sign in
+            </Button> 
+          </SignInButton>
+      </SignedOut>
+      <SignedIn>
+        <UserButton />
+      </SignedIn>
+    </header>
   );
 }
 
